@@ -1,3 +1,5 @@
+UPDATE - this project is currently paused.
+
 Hello there! 😊👋👋👋
 
 I'm Victor Wilson and I enjoy solving problems with software. This is my effort to solve a problem of my own by creating a solution that allows me to write and manage blog posts on my soon-to-be-created website. Thought to get started on the blog editor first. 😉
